@@ -1,3 +1,0 @@
-0000000000000000000000000000000000000000 1f9a28e4d2694f567faec77f0f8a2a3cb100422f Aditya Jadhav <adityajadhav@example.com> 1773069153 +0530	commit (initial): Initial commit: Solar Intelligence Platform v1.0.0
-1f9a28e4d2694f567faec77f0f8a2a3cb100422f 9a0a45c14ced319f25101083a4f18f679a0920d3 Aditya Jadhav <adityajadhav@example.com> 1773590325 +0530	commit: feat: add SCADA overview and ESP32 monitoring updates
-9a0a45c14ced319f25101083a4f18f679a0920d3 f894adaef324eb33fbd039748c0a3ad41d23a9dd Aditya Jadhav <adityajadhav@example.com> 1781414261 +0530	commit: docs: add hackathon-ready README; finalize SCADA, AI, and ESP32 updates

@@ -30,8 +30,10 @@ jobs:
       - name: Verify topology definitions and transition planning
         run: npm run verify
 
-      - name: Typecheck (strict)
-        run: npm run lint
-
+      # `next build` also emits next-env.d.ts, which supplies the ambient module
+      # declarations for static image imports that the strict typecheck needs.
       - name: Build
         run: npm run build
+
+      - name: Typecheck (strict)
+        run: npm run lint
