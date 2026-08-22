@@ -2,6 +2,11 @@
 
 **Adaptive Energy. Reconfigured.**
 
+[![verify](https://github.com/AdityaJadhav13/Faraway-nikhiljsharma876-REVARQ/actions/workflows/verify.yml/badge.svg)](https://github.com/AdityaJadhav13/Faraway-nikhiljsharma876-REVARQ/actions/workflows/verify.yml)
+![topology checks](https://img.shields.io/badge/topology%20invariants-112%20checks-brightgreen)
+![panels](https://img.shields.io/badge/array-6%20modules%20%C2%B7%2016%20relays-blue)
+![challenge](https://img.shields.io/badge/FAR%20AWAY%202026-Challenge%20%23198-orange)
+
 A photovoltaic array is wired once and never rewired. REVARQ removes that constraint: six modules,
 sixteen relays, and a control loop that lets the array **re-decide its own electrical topology** as
 shading conditions change — sensing every module individually, predicting the output of each
