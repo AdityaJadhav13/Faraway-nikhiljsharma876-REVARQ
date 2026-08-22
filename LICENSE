@@ -1,0 +1,22 @@
+REVARQ — Dynamic PV Array Topology Optimization System
+Copyright (c) 2026 REVARQ. All rights reserved.
+
+This repository is published for the evaluation of FAR AWAY 2026 (Round 2,
+Challenge #198) and for technical review.
+
+The hardware designs, firmware, algorithms, software and documentation
+contained herein are proprietary. No licence, express or implied, is granted
+to copy, modify, distribute, sublicense, manufacture from, or create
+derivative works of this material, in whole or in part, without prior written
+consent from the authors.
+
+Viewing, cloning and reading for the purposes of evaluation, review and
+academic reference are permitted.
+
+Documents in `Documents/` are technical reports issued for review. Where a
+document carries its own confidentiality notice, that notice governs.
+
+THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THIS IS
+EXPERIMENTAL POWER-ELECTRONICS RESEARCH INVOLVING LIVE DC SOURCES AND
+SWITCHING HARDWARE. THE AUTHORS ACCEPT NO LIABILITY FOR ANY DAMAGE, INJURY OR
+LOSS ARISING FROM ITS USE OR REPRODUCTION.

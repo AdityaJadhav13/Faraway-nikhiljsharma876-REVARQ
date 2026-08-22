@@ -1,0 +1,8 @@
+docs: add hackathon-ready README; finalize SCADA, AI, and ESP32 updates
+
+Reframe README around the Agentic & Autonomous Systems theme (perceive →
+decide → act loop, AUTO-mode self-management, predictive shading, watchdog
+self-healing) and ship the SCADA overview, analytics/health UI refresh,
+and ESP32 firmware/telemetry updates.
+
+Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>

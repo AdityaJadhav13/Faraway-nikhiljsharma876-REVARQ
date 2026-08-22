@@ -1,0 +1,31 @@
+{
+  "name": "revarq",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "tsc --noEmit",
+    "format": "prettier --write .",
+    "verify:topology": "node --import ./scripts/alias-hook.mjs scripts/verify-topology.mts",
+    "verify:transition": "node --import ./scripts/alias-hook.mjs scripts/verify-transition.mts",
+    "verify": "npm run verify:topology && npm run verify:transition"
+  },
+  "dependencies": {
+    "geist": "^1.7.2",
+    "next": "^16.3.1",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.3",
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
+    "prettier": "^3.9.6",
+    "prettier-plugin-tailwindcss": "^0.6.14",
+    "tailwindcss": "^4.3.3",
+    "typescript": "~5.9.3"
+  }
+}

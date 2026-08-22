@@ -1,0 +1,6 @@
+# Source assets and review artefacts — neither is served.
+# public/product/ holds the processed images the site actually imports.
+brand-images/
+docs/
+scripts/
+.next/

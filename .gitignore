@@ -1,0 +1,42 @@
+# ── Secrets ────────────────────────────────────────────────────────────
+# Never commit real credentials. Copy secrets.example.h -> secrets.h.
+secrets.h
+.env
+.env.*
+!.env.example
+
+# ── Node / Next.js (REVARQ-Website) ───────────────────────────────────
+node_modules/
+.next/
+out/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+
+# ── Flutter / Dart (PV Optimizer Control Dashboard) ───────────────────
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+.pub-cache/
+.pub/
+*.iml
+.idea/
+
+# ── KiCad (REVARQ-HARDWARE) ───────────────────────────────────────────
+*-backups/
+*.kicad_prl
+*.lck
+~*.lck
+fp-info-cache
+\#auto_saved_files\#
+
+# ── Editor / OS ───────────────────────────────────────────────────────
+.DS_Store
+.vscode/
+*.swp
+
+# ── Nested repository ─────────────────────────────────────────────────
+# The Flutter dashboard also lives in its own standalone repo. Its source
+# is vendored here; its .git directory is not.
+PV Optimizer Control Dashboard/.git/
